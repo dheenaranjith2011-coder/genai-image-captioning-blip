@@ -106,7 +106,7 @@ demo.launch()
 ```
 
 ### OUTPUT:
- <img width="2906" height="1440" alt="cow" src="https://github.com/user-attachments/assets/ce335e51-c18d-4e8f-a46d-67b663018d32" />
+ <img width="1046" height="544" alt="cow2" src="https://github.com/user-attachments/assets/7a05f6d8-8178-4036-b066-488bf5295f79" />
 
 
 
